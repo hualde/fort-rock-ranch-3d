@@ -1,0 +1,415 @@
+{
+ "property": {
+  "name": "Fort Rock Ranch",
+  "acres": 113231,
+  "deededAcres": 52677,
+  "stateLeaseAcres": 51469,
+  "otherAcres": 9085,
+  "price": "$33,000,000",
+  "county": "Yavapai & Mohave Counties, Arizona",
+  "brokerage": "Headquarters West Ltd.",
+  "listingUrl": "https://www.headquarterswest.com/hqwweb5/brochure.php?ID=296",
+  "elevationRangeFt": [
+   3509,
+   6214
+  ],
+  "creekMiles": 26.4,
+  "gisAcres": 113187,
+  "mappedTenureAcres": {
+   "deeded": 52944,
+   "stateLease": 51200,
+   "otherPrivate": 9117
+  }
+ },
+ "origin": {
+  "lon": -113.3202,
+  "lat": 35.08507,
+  "mPerDegLon": 91193.67546801255,
+  "mPerDegLat": 110943.04657985132,
+  "baseElevationM": 1069.45
+ },
+ "inner": {
+  "minE": -16896.0,
+  "maxE": 16896.0,
+  "minN": -12672.0,
+  "maxN": 12672.0,
+  "nx": 2113,
+  "nz": 1585,
+  "step": 16.0,
+  "minElevM": 1031.848876953125,
+  "maxElevM": 2005.365966796875
+ },
+ "outer": {
+  "minE": -48000.0,
+  "maxE": 48000.0,
+  "minN": -48000.0,
+  "maxN": 48000.0,
+  "nx": 1001,
+  "nz": 1001,
+  "step": 96.0,
+  "minElevM": 547.963134765625,
+  "maxElevM": 2276.430908203125,
+  "holeCol0": 324,
+  "holeCol1": 676,
+  "holeRow0": 368,
+  "holeRow1": 632
+ },
+ "blockSize": 2112.0,
+ "blocks": [
+  [
+   7,
+   2
+  ],
+  [
+   7,
+   3
+  ],
+  [
+   8,
+   6
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   9,
+   6
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   3,
+   10
+  ]
+ ],
+ "chm": {
+  "nx": 1408,
+  "nz": 1056,
+  "maxHeightM": 25.5
+ },
+ "trees": {
+  "heightScale": 1.0,
+  "coreScale": 0.52,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 1016211,
+  "hydroSegments": 1771,
+  "roadsCount": 414,
+  "buildingsCount": 340
+ },
+ "qualityAudit": {
+  "totalTrees": 1016211,
+  "onRanchTrees": 777402,
+  "crownsDetected": 6443133,
+  "juniper": 785684,
+  "pinyonPine": 60853,
+  "cottonwoodAsh": 8312,
+  "oakChaparral": 158620,
+  "ponderosa": 235,
+  "willow": 2507,
+  "crownsTouchingRivers": 0,
+  "crownsTouchingCreeks": 0,
+  "crownsTouchingSeasonalWashes": 0,
+  "crownsTouchingPondsAndReservoirs": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 428,
+  "streamSegmentsChecked": 1771,
+  "roofsChecked": 682
+ },
+ "anchors": {
+  "highPoint": [
+   5640.0,
+   8480.0
+  ],
+  "headquarters": [
+   -560,
+   6900
+  ],
+  "home": [
+   -640,
+   5690
+  ],
+  "camps": [
+   {
+    "name": "Badger Camp",
+    "at": [
+     15092,
+     -2662
+    ]
+   },
+   {
+    "name": "Cement Camp",
+    "at": [
+     -5332,
+     -4784
+    ]
+   },
+   {
+    "name": "Knight Creek Camp",
+    "at": [
+     -13418,
+     4075
+    ]
+   }
+  ],
+  "lakes": [
+   {
+    "name": "Meadow Lake",
+    "at": [
+     -769,
+     5341
+    ]
+   },
+   {
+    "name": "Horse Lake",
+    "at": [
+     -1220,
+     6635
+    ]
+   },
+   {
+    "name": "Tom Bacon Lake",
+    "at": [
+     -1601,
+     6607
+    ]
+   },
+   {
+    "name": "Cedar Basin Tank",
+    "at": [
+     -9069,
+     1471
+    ]
+   },
+   {
+    "name": "Little South Tank",
+    "at": [
+     8716,
+     -347
+    ]
+   },
+   {
+    "name": "Rose Tank",
+    "at": [
+     3073,
+     7592
+    ]
+   },
+   {
+    "name": "Fred Cook Tank",
+    "at": [
+     2296,
+     378
+    ]
+   },
+   {
+    "name": "Three Sisters Tank",
+    "at": [
+     -5392,
+     5629
+    ]
+   }
+  ],
+  "creeks": [
+   {
+    "name": "Trout Creek",
+    "at": [
+     412.0,
+     -2800.4
+    ]
+   },
+   {
+    "name": "Trout Creek",
+    "at": [
+     9352.6,
+     3108.3
+    ]
+   },
+   {
+    "name": "Trout Creek",
+    "at": [
+     -6987.6,
+     -9693.4
+    ]
+   },
+   {
+    "name": "Trout Creek",
+    "at": [
+     -13996.0,
+     -9686.1
+    ]
+   },
+   {
+    "name": "Fort Rock Creek",
+    "at": [
+     164.4,
+     1047.9
+    ]
+   },
+   {
+    "name": "Fort Rock Creek",
+    "at": [
+     -477.9,
+     4113.4
+    ]
+   },
+   {
+    "name": "Knight Creek",
+    "at": [
+     -11936.0,
+     4172.0
+    ]
+   },
+   {
+    "name": "Ash Creek",
+    "at": [
+     -10736.4,
+     -8232.0
+    ]
+   },
+   {
+    "name": "East Ash Creek",
+    "at": [
+     -10535.1,
+     -3080.0
+    ]
+   },
+   {
+    "name": "Muddy Creek",
+    "at": [
+     13216.4,
+     2200.0
+    ]
+   }
+  ],
+  "peaks": [
+   {
+    "name": "Palomino Peak",
+    "at": [
+     1440,
+     -9816,
+     6084
+    ]
+   },
+   {
+    "name": "Devils Hump",
+    "at": [
+     -2132,
+     2620,
+     5723
+    ]
+   },
+   {
+    "name": "Mohon Peak",
+    "at": [
+     1966,
+     -15052
+    ]
+   },
+   {
+    "name": "Three Sisters",
+    "at": [
+     -4800,
+     6052,
+     5708
+    ]
+   },
+   {
+    "name": "Bald Mountain",
+    "at": [
+     42913,
+     -22903
+    ]
+   },
+   {
+    "name": "Indian Head",
+    "at": [
+     -4552,
+     -500,
+     6152
+    ]
+   },
+   {
+    "name": "Pony Mesa",
+    "at": [
+     -12652,
+     -7668,
+     4815
+    ]
+   },
+   {
+    "name": "Snow Mountain",
+    "at": [
+     -16872,
+     -2719
+    ]
+   },
+   {
+    "name": "Mount Hope",
+    "at": [
+     19069,
+     -16186
+    ]
+   },
+   {
+    "name": "Penitentiary Mountain",
+    "at": [
+     -14992,
+     2352,
+     5300
+    ]
+   },
+   {
+    "name": "S H Peak",
+    "at": [
+     3804,
+     -10408,
+     6402
+    ]
+   },
+   {
+    "name": "Cross Mountain",
+    "at": [
+     7064,
+     8220,
+     6446
+    ]
+   },
+   {
+    "name": "Bozarth Mesa",
+    "at": [
+     17038,
+     -37502
+    ]
+   }
+  ],
+  "exit91": [
+   -4142,
+   11545
+  ],
+  "seligman": [
+   40381,
+   26685
+  ]
+ },
+ "sources": [
+  "USGS 3DEP 1 m lidar DEM",
+  "USDA NAIP June 2025, 4-band, 0.6 m",
+  "Meta / WRI canopy height v2",
+  "Copernicus Sentinel-2",
+  "LANDFIRE vegetation types",
+  "USGS NHD, re-traced on lidar and photo",
+  "Headquarters West ranch map on BLM survey sections",
+  "FEMA / ORNL USA Structures",
+  "USGS GNIS",
+  "OpenStreetMap"
+ ]
+}
